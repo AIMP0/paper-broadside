@@ -1,0 +1,7 @@
+table 2, reported wins vs Eff. Rainbow: 19/26
+table wins: 18 non-wins: [('ALIEN', -181.7), ('AMIDAR', -46.5), ('CRAZY CLIMBER', -4038.8), ('FREEWAY', -1.2), ('HERO', -577.7), ('KUNG FU MASTER', -38.3), ('QBERT', -110.5), ('ROAD RUNNER', -3939.0)]
+smallest absolute gap: 1.0
+appendix wins: 18
+max mean discrepancy: 0.05
+wins against all four methods: 7
+above human: ['JAMESBOND', 'KRULL']
