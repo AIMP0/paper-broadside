@@ -1,0 +1,10 @@
+printed vs code: Qbert 11.5 7845.0 => 163.9 13455.0
+printed vs code: RoadRunner 68.4 42054.7 => 11.5 7845.0
+printed vs code: Seaquest 24.9 69571.3 => 68.4 42054.7
+printed vs code: PrivateEye 163.9 13455.0 => 24.9 69571.3
+column 3 printed mean/median 0.421217 0.292453 by name 0.47625 0.277356
+column 4 printed mean/median 0.460171 0.327478 by name 0.500692 0.327478
+column 5 printed mean/median 0.433232 0.265731 by name 0.479903 0.222309
+column 6 printed mean/median 0.447813 0.232603 by name 0.497551 0.193197
+column 7 printed mean/median 0.615267 0.304835 by name 0.659905 0.291168
+column 8 printed mean/median 0.880872 0.382125 by name 0.933034 0.347227
