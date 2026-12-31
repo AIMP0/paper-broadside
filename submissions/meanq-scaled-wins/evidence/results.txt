@@ -1,0 +1,9 @@
+section 5.2, reported wins vs Scaled BBF: 19/26
+BBF wins, ties, losses: 14 1 11
+non-wins: [('Asterix', -150.6), ('Boxing', 0.0), ('Breakout', -155.0), ('Freeway', -1.4), ('Frostbite', -463.5), ('Gopher', -396.0), ('Hero', -2022.9), ('Kangaroo', -2847.0), ('Krull', -455.4), ('KungFuMaster', -5143.8), ('MsPacman', -79.8), ('Qbert', -984.3)]
+min absolute difference: 0.0
+strict wins after normalization: 14
+Scaled BBF wins, ties, losses: 17 0 9
+non-wins: [('BankHeist', -120.1), ('Freeway', -3.0), ('Hero', -503.1), ('Kangaroo', -5147.6), ('Krull', -47.6), ('MsPacman', -40.0), ('Pong', -0.6), ('Qbert', -1999.8), ('RoadRunner', -2069.4)]
+min absolute difference: 0.6
+strict wins after normalization: 17
