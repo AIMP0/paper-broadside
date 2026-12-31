@@ -1,0 +1,6 @@
+main vs appendix mean differences: [('Qbert', '13781.9', '14448.5')]
+Alien [1093.1, 622.2, 710.3] mean, population std: 808.53333 204.40816
+Qbert [15458.1, 14577.5, 13310.0] mean, population std: 14448.53333 881.68691
+main 1.942635 1.090201
+replace_Qbert_by_appendix_mean 1.944564 1.115278
+appendix_three_seeds 1.944754 1.115752
