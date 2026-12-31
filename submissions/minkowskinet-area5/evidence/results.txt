@@ -1,0 +1,9 @@
+paper nearest: sum=848.54, n=13, mean=65.27230769, report=65.35
+mean range=[65.26769231,65.28076923], report range=[65.345,65.355], gap=0.06423077
+paper truncate: sum=848.54, n=13, mean=65.27230769, report=65.35
+mean range=[65.27230769,65.28923077], report range=[65.35,65.36], gap=0.06076923
+perfect control nearest: sum=1300.0, n=13, mean=100.00000000, report=100.0
+mean range=[99.95000000,100.00000000], report range=[99.95,100], gap=0.00000000
+excluding beam: 70.71166667
+MinkowskiNet20 nearest: sum=814.54, n=13, mean=62.65692308, report=62.60
+mean range=[62.64846154,62.66538462], report range=[62.595,62.605], gap=0.04346154
