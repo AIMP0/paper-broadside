@@ -1,0 +1,6 @@
+#Games > 0 0 28 25 25 26 26
+games: 26 positive raw human scores: 26
+positive HNS by column: [0, 26, 25, 25, 26, 26]
+H > R for all games: True
+SPR+resets > Human: 7
+mean HNS, SPR+resets: 0.900816
