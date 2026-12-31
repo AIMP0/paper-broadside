@@ -1,0 +1,9 @@
+Mean(↑) 0.000 1.000 0.616 1.120 0.956 1.046 1.022
+Median(↑) 0.000 1.000 0.396 0.466 0.505 0.289 0.790
+HNS sum: 27.4836881 N: 26
+mean 1.0570649 rounding bounds 1.0543549 1.0598147
+median 0.7899745 rounding bounds 0.7899346 0.7900145
+middle games: [(0.7804223935635266, 'Kangaroo'), (0.7995266601698455, 'Gopher')]
+above human: 9
+matches table 9: 26
+above IRIS: 18
