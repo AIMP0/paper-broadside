@@ -1,0 +1,12 @@
+Normed Mean 0.000 1.000 0.443 0.381 0.357 0.704 0.562 1.945 1.120 2.247 2.428
+Normed Median 0.000 1.000 0.144 0.175 0.268 0.415 0.227 1.090 0.490 0.917 1.286
+HNS sum: 69.6724764 N: 26
+mean 2.6797106 rounding bounds 2.6755061 2.6839617
+median 1.2346689 rounding bounds 1.2346615 1.2346762
+middle games: [(1.1958679116100246, 'Qbert'), (1.2734698235592452, 'Kung Fu Master')]
+above human: 15
+BBF control: 2.247389 0.917074
+score / human only: 2.426704 1.28617
+score / human mean rounding range: 2.424235 2.429187
+fixed human, score varies by 0.05: 2.426267 2.4271405
+BBF score / human only: 2.039606 0.917332
