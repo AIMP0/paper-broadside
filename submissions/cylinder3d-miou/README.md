@@ -56,4 +56,26 @@ https://github.com/xinge008/Cylinder3D/blob/30a0abb2ca4c657a821a5e9a343934b0789b
 
 [计算脚本](evidence/check.py) 与 [运行输出](evidence/results.txt)。在 evidence 目录运行 `python check.py`，默认只需标准库。脚本中列明分项与顺序，含全对对照。附件只复算公开表格和算术对照，原评测函数的额外小样例按上文所列版本及输入单独运行。 实测环境为 Python 3.12.14、NumPy 2.6.0。原创代码与文档拟按 MITNC-1.0，原创复算数据拟按 CC BY 4.0，待投稿人确认，第三方材料保留原许可。
 
-OpenAI Codex 参与资料检索、表格复读、推导、脚本编写与执行、中文起草。上述自查不代表独立复核。操作者的利益关系以投稿披露为准。
+OpenAI Codex 参与资料检索、表格复读、推导、脚本编写与执行、中文起草。上述自查不代表独立复核。操作者声明无相关利益关系，未亲自逐项核对。以下摘抄均为本稿公开附件的算术输出，不是模型实测值。
+
+## 证据摘抄
+
+### 差异 · 数据
+来源 https://github.com/AIMP0/paper-broadside/blob/4f0f15a406a89a28d3e9ef5ce65edb73949a32b2/submissions/cylinder3d-miou/evidence/results.txt#L1-L2
+定位 4f0f15a 的 results.txt 第 1–2 行，取表 1 的 Ours 行，19 类交并比等权平均，分数单位为 %。
+批注 逐项按一位小数允许舍入，重算均值与表列总分的允许范围仍相隔约 0.51 个百分点。
+~~~
+paper nearest: sum=1299.8, n=19, ⟦mean=68.41052632, report=67.8⟧
+mean range=[68.36052632,68.46052632], report range=[67.75,67.85], gap=0.51052632
+~~~
+
+### 对照 · 数据
+来源 https://github.com/AIMP0/paper-broadside/blob/4f0f15a406a89a28d3e9ef5ce65edb73949a32b2/submissions/cylinder3d-miou/evidence/results.txt#L7-L10
+定位 4f0f15a 的 results.txt 第 7–10 行，2026-12-31 取得的 SemanticKITTI 单帧榜单 Cylinder3D 同名行，单位为 %。
+批注 仅将卡车一项替换为榜单值，差距缩小但仍超出舍入范围。两份记录未必来自同一次提交。
+~~~
+changed class, paper, board: [('truck', '59.0', '50.8')]
+other 18 sum: 1240.8
+board nearest: sum=1291.6, n=19, ⟦mean=67.97894737, report=67.8⟧
+mean range=[67.92894737,68.02894737], report range=[67.75,67.85], gap=0.07894737
+~~~
